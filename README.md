@@ -39,7 +39,7 @@
 ### 🏅 42 Barcelona
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-c_bonus.svg" alt="piscina-c" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-c.svg" alt="piscina-c" height="70" />
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-ciber_bonus.svg" alt="piscina-ciber" height="70" />
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-python_bonus.svg" alt="piscina-python" height="70" />
 </p>
@@ -61,7 +61,7 @@
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/call-me-maybe_bonus.svg" alt="call-me-maybe" height="70" />
 </p>
 
-<sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = con bonus</sub>
+<sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = con bonus · en piscinas, finalizada</sub>
 
 
 ---
