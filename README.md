@@ -33,25 +33,45 @@
 
 ---
 
-### 🏅 42 Common Core
+### 🏅 42 Barcelona
 
 <p align="center">
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/libftm.png" alt="libft" height="90" />
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/get_next_linem.png" alt="get_next_line" height="90" />
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/ft_printfm.png" alt="ft_printf" height="90" />
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/push_swapm.png" alt="push_swap" height="90" />
-  <img src="https://raw.githubusercontent.com/ayogun/42-project-badges/main/badges/born2berootm.png" alt="Born2beroot" height="90" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-c_bonus.svg" alt="piscina-c" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-ciber_bonus.svg" alt="piscina-ciber" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/piscina-python_bonus.svg" alt="piscina-python" height="70" />
+</p>
+
+<p align="center">
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/libft_bonus.svg" alt="libft" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/reloaded_bonus.svg" alt="reloaded" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/get_next_line_bonus.svg" alt="get_next_line" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/ft_printf_bonus.svg" alt="ft_printf" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/push_swap_bonus.svg" alt="push_swap" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/a-maze-ing_bonus.svg" alt="a-maze-ing" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/born2beroot_bonus.svg" alt="born2beroot" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/python-modules_bonus.svg" alt="python-modules" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/codexion_bonus.svg" alt="codexion" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/fly-in_bonus.svg" alt="fly-in" height="70" />
+  <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/call-me-maybe_bonus.svg" alt="call-me-maybe" height="70" />
 </p>
 
 | Milestone | Proyecto | Lenguaje | Nota |
 |:---:|---|:---:|:---:|
-| **M1** · Fundamentos en C | libft · get_next_line · ft_printf · Born2beroot | `C` `Linux` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M2** · Python y algoritmia | Python Piscine | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| | [push_swap](https://github.com/p0luxx/FT_PUSH_SWAP) | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| | A-Maze-ing | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M3** · Concurrencia y lógica | codexion | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| | fly-in | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M4** · IA y redes | Pac-Man | `Python` | ![en curso](https://img.shields.io/badge/en%20curso-d29922?style=flat-square) |
+| **M0** · Fundamentos en C | libft | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | Reloaded | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+| **M1** · C y algoritmia | get_next_line | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | ft_printf | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | [push_swap](https://github.com/p0luxx/FT_PUSH_SWAP) | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+| **M2** · Python y sistemas | A-Maze-ing | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | Born2beroot | `Linux` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | Python Piscine (módulos 00–10) | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+| **M3** · Concurrencia, grafos y LLM | codexion | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | fly-in | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+|  | call me maybe | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
+| **M4** · Redes e IA | Pac-Man | `Python` | ![en curso](https://img.shields.io/badge/en%20curso-d29922?style=flat-square) |
+
+<sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = con bonus</sub>
+
 
 ---
 
