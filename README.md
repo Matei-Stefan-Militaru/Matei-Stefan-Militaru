@@ -17,7 +17,10 @@
 - 🎓 Estudio **Ingeniería de Software en [42 Barcelona](https://www.42barcelona.com/)**: sin profesores ni clases, solo proyectos y revisión entre compañeros
 - 🛠️ Antes, **Técnico Superior en Informática** (IES Mor de Fuentes)
 - 🔍 Me gusta entender cómo funcionan las cosas por dentro: algoritmos, memoria, procesos
-- 🌱 Ahora mismo: **Pac-Man en Python** — motor de juego, IA de fantasmas y validación de mapas
+- 🌱 Ahora mismo:
+  - **Pac-Man en Python**: motor de juego, IA de fantasmas y validación de mapas
+  - **RAG**: recuperación de información con LLMs
+  - **NetPractice**: redes, direccionamiento IP y subnetting
 - 🌍 Rumano (nativo) · Español · Inglés
 
 ---
