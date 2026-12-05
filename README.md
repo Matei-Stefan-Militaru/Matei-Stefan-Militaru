@@ -58,20 +58,20 @@
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/call-me-maybe_bonus.svg" alt="call-me-maybe" height="70" />
 </p>
 
-| Milestone | Proyecto | Lenguaje | Nota |
-|:---:|---|:---:|:---:|
-| **M0** · Fundamentos en C | libft | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | Reloaded | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M1** · C y algoritmia | get_next_line | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | ft_printf | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | [push_swap](https://github.com/p0luxx/FT_PUSH_SWAP) | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M2** · Python y sistemas | A-Maze-ing | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | Born2beroot | `Linux` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | Python Piscine (módulos 00–10) | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M3** · Concurrencia, grafos y LLM | codexion | `C` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | fly-in | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-|  | call me maybe | `Python` | ![125](https://img.shields.io/badge/125%2F100-2ea043?style=flat-square) |
-| **M4** · Redes e IA | Pac-Man | `Python` | ![en curso](https://img.shields.io/badge/en%20curso-d29922?style=flat-square) |
+| Milestone | Proyecto | Lenguaje |
+|:---:|---|:---:|
+| **M0** · Fundamentos en C | libft | `C` |
+|  | Reloaded | `C` |
+| **M1** · C y algoritmia | get_next_line | `C` |
+|  | ft_printf | `C` |
+|  | [push_swap](https://github.com/p0luxx/FT_PUSH_SWAP) | `C` |
+| **M2** · Python y sistemas | A-Maze-ing | `Python` |
+|  | Born2beroot | `Linux` |
+|  | Python Piscine (módulos 00–10) | `Python` |
+| **M3** · Concurrencia, grafos y LLM | codexion | `C` |
+|  | fly-in | `Python` |
+|  | call me maybe | `Python` |
+| **M4** · Redes e IA | Pac-Man | `Python` |
 
 <sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = con bonus</sub>
 
