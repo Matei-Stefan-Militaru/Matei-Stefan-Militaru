@@ -49,6 +49,9 @@
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/push_swap_bonus.svg" alt="push_swap" height="70" />
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/a-maze-ing_bonus.svg" alt="a-maze-ing" height="70" />
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/born2beroot_bonus.svg" alt="born2beroot" height="70" />
+</p>
+
+<p align="center">
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/python-modules_bonus.svg" alt="python-modules" height="70" />
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/codexion_bonus.svg" alt="codexion" height="70" />
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/fly-in_bonus.svg" alt="fly-in" height="70" />
