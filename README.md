@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Hola%2C+soy+Matei+%F0%9F%91%8B;Software+Engineering+%40+42+Barcelona;C+%C2%B7+Python+%C2%B7+SQL+%C2%B7+Linux" alt="Hola, soy Matei" />
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=26&duration=3500&pause=800&color=58A6FF&center=true&vCenter=true&width=620&lines=Hola%2C+soy+Stefan+%F0%9F%91%8B;Software+Engineering+%40+42+Barcelona;C+%C2%B7+Python+%C2%B7+SQL+%C2%B7+Linux" alt="Hola, soy Stefan" />
 
 <p>
   <a href="https://www.linkedin.com/in/matei-stefan-militaru/"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
