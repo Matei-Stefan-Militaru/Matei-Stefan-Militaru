@@ -61,7 +61,7 @@
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/call-me-maybe_bonus.svg" alt="call-me-maybe" height="70" />
 </p>
 
-<sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = con bonus · en piscinas, finalizada</sub>
+<sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = proyecto con bonus / piscina finalizada</sub>
 
 
 ---
