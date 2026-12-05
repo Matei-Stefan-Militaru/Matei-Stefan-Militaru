@@ -58,21 +58,6 @@
   <img src="https://raw.githubusercontent.com/Matei-Stefan-Militaru/42-new-core-badges/main/badges/call-me-maybe_bonus.svg" alt="call-me-maybe" height="70" />
 </p>
 
-| Milestone | Proyecto | Lenguaje |
-|:---:|---|:---:|
-| **M0** · Fundamentos en C | libft | `C` |
-|  | Reloaded | `C` |
-| **M1** · C y algoritmia | get_next_line | `C` |
-|  | ft_printf | `C` |
-|  | [push_swap](https://github.com/p0luxx/FT_PUSH_SWAP) | `C` |
-| **M2** · Python y sistemas | A-Maze-ing | `Python` |
-|  | Born2beroot | `Linux` |
-|  | Python Piscine (módulos 00–10) | `Python` |
-| **M3** · Concurrencia, grafos y LLM | codexion | `C` |
-|  | fly-in | `Python` |
-|  | call me maybe | `Python` |
-| **M4** · Redes e IA | Pac-Man | `Python` |
-
 <sub>Insignias propias: <a href="https://github.com/Matei-Stefan-Militaru/42-new-core-badges">42-new-core-badges</a> · ⭐ = con bonus</sub>
 
 
